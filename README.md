@@ -1,9 +1,33 @@
-# Example Mod
+# حجر قوي
 
-## Setup
+مود ماين كرافت (Fabric) لنسخة 1.21.1
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## الميزة
+معول يكسر 3 بلوكات 
 
-## License
+- **النوع**: أداة (معول، درجة ماسي)
+- نمط التفعيل: عند حمل العنصر/البلوك باليد
+- التأثير:  — يُجدد تلقائياً
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+## معلومات تقنية
+
+- **Mod ID**: `alimhd`
+- **Package**: `com.example.alimhd`
+- **Minecraft**: `1.21.1`
+- **Fabric Loader**: `>= 0.20.1`
+- **Fabric API**: `0.116.19+1.21.1`
+- **Java**: 21 (لتشغيل اللعبة) — أدوات البناء تستخدم JDK 25
+
+## البناء يدوياً
+
+```bash
+./gradlew build
+```
+الملف الجاهز للتوزيع يكون في `build/libs/alimhd-1.0.0.jar` (تجاهل ملفات `-sources` و `-dev`).
+
+## التثبيت
+
+1. ثبّت [Fabric Loader](https://fabricmc.net/use/).
+2. ضع Fabric API وملف هذا المود داخل مجلد `mods`.
+
+أُنشئ هذا المود عبر ModForge — مصنع مودات يعمل بالكامل في المتصفح.
